@@ -136,6 +136,9 @@ def main(argv=None):
     p.add_argument("--port", type=int, default=8765)
     a = p.parse_args(argv)
     if a.http:
+        from . import web
+
+        web.register(mcp, backend)
         mcp.run(transport="http", host=a.host, port=a.port)
     else:
         mcp.run()

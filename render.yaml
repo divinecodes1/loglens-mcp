@@ -1,0 +1,16 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: loglens-mcp
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: LOGLENS_DEMO_NOTE
+        value: "Synthetic demo data: 6 hours of logs from 5 services starting 2026-12-01T00:00Z, with 4 injected incidents and deploy events. Use ISO times in that window."
+      - key: LOGLENS_DEMO_START
+        value: "2026-12-01T00:00Z"
+      - key: LOGLENS_DEMO_END
+        value: "2026-12-01T06:00Z"
