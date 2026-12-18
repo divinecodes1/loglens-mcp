@@ -86,3 +86,7 @@ Faults: `db_pool_exhausted`, `dependency_timeout`, `bad_config`, `cpu_saturation
 
 The Loki and Elasticsearch backends are written against their documented HTTP APIs and covered by
 query-builder tests, but they have **not yet been run against live clusters**. Run `demo/` to check them end to end.
+
+## Design decisions
+
+The key design decisions, with their context and trade-offs, are recorded as [architecture decision records](docs/adr/).
